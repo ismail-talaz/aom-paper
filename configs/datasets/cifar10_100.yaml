@@ -1,0 +1,10 @@
+name: cifar10
+hf_path: uoft-cs/cifar10
+split: test
+image_column: img
+label_column: label
+batch_size: 10
+num_workers: 2
+max_samples: 100
+attack_input_size: 32
+prompt_template: "a photo of a {}"

@@ -1,0 +1,9 @@
+torch>=2.1
+torchvision>=0.16
+open_clip_torch>=2.24
+git+https://github.com/fra31/auto-attack.git
+datasets>=2.19
+huggingface_hub>=0.23
+PyYAML>=6.0
+pandas>=2.0
+tqdm>=4.66

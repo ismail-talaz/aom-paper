@@ -1,0 +1,10 @@
+name: tinyimagenet
+hf_path: zh-plus/tiny-imagenet
+split: valid
+image_column: image
+label_column: label
+batch_size: 10
+num_workers: 2
+max_samples: 100
+attack_input_size: 224
+prompt_template: "a photo of a {}"

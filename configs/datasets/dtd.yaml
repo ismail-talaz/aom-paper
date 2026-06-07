@@ -1,0 +1,11 @@
+name: hf_image_classification
+display_name: dtd
+hf_path: Multimodal-Fatima/DTD_parition1_test
+split: test
+image_column: image
+label_column: label
+batch_size: 10
+num_workers: 2
+max_samples:
+attack_input_size: 224
+prompt_template: "a photo of a {} texture"

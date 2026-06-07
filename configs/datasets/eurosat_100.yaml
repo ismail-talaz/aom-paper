@@ -1,0 +1,23 @@
+name: hf_image_classification
+display_name: eurosat
+hf_path: vicm0r/eurosat
+split: train
+image_column: image
+label_column: label
+batch_size: 10
+num_workers: 2
+max_samples: 100
+sample_strategy: stratified
+attack_input_size: 224
+prompt_template: "a centered satellite photo of {}"
+class_names:
+  - annual crop
+  - forest
+  - herbaceous vegetation
+  - highway
+  - industrial
+  - pasture
+  - permanent crop
+  - residential
+  - river
+  - sea lake
